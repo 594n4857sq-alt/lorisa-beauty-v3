@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #FAF9F6;
+  --foreground: #1A1A1A;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-cormorant), serif;
+}
+
+.hover-glow:hover {
+  text-shadow: 0 0 10px rgba(184, 134, 11, 0.4);
+}
